@@ -1,0 +1,14 @@
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+applet/
+application.linux-arm64/
+application.linux-armv6xx/
+application.linux32/
+application.linux64/
+application.macosx/
+application.windows32/
+application.windows64/
+*.class
+*.exe
